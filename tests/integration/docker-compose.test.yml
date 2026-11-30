@@ -23,7 +23,7 @@ services:
       retries: 30
 
   tracing-db-test:
-    image: codenotary/immudb:1.11.2-bullseye-slim
+    image: codenotary/immudb:1.12.1-bullseye-slim
     environment:
       IMMUDB_ADMIN_PASSWORD: ${TRACING_DB_ADMIN_PASSWORD}
       IMMUDB_WEB_SERVER: false
