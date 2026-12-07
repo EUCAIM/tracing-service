@@ -23,7 +23,6 @@ class UpdateDetails(str, Enum):
     AUTHOR_CHANGED = "AUTHOR_CHANGED"
 
 class TraceVersion(IntEnum):
-    V1 = 1
     V2 = 2
 
 class TraceTarget(str, Enum):
