@@ -81,7 +81,6 @@ async def get_traces(trace_id: str = Path(..., description="The ID of the trace 
     """
     try:
         trace = await manager.get_trace(trace_id)
-        logger.info(trace)
         return trace
     except (UnhandledTypeException, DataIntegrityException) as e:
         logger.error(e, exc_info=True)

@@ -7,7 +7,6 @@ from app.core.logging import logging
 from app.core.settings import get_settings
 from app.core.settings_secret import get_settings_secret
 
-
 logger = logging.getLogger(__name__)
 settings = get_settings()
 

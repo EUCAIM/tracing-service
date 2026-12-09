@@ -35,7 +35,7 @@ spec:
             secretName: tracing-service-secrets
       containers:
         - name: webservice
-          image: tracing-service:1.0.1-alpha
+          image: tracing-service:1.0.6-beta
           imagePullPolicy: IfNotPresent
           volumeMounts:
             - name: tracing-service-config

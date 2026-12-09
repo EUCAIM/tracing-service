@@ -26,7 +26,7 @@ spec:
         fsGroupChangePolicy: "OnRootMismatch"
       containers:
         - name: tracing-db
-          image: codenotary/immudb:1.11.2-bullseye-slim
+          image: codenotary/immudb:1.12.1-bullseye-slim
           imagePullPolicy: IfNotPresent
           ports:
             - name: tracing-db-psql
